@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 178" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<title>Task-responsive camera targeting with two instruments</title>
+<defs>
+ <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M0 18V0H18" stroke="#80b8b4" stroke-opacity=".25" stroke-width=".85"/></pattern>
+ <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#76acae"/><stop offset=".24" stop-color="#f5ffff"/><stop offset=".46" stop-color="#c1dddd"/><stop offset=".77" stop-color="#77b3b1"/><stop offset="1" stop-color="#488b90"/></linearGradient>
+ <g id="jaw" stroke="#24595f" stroke-width="1.35">
+  <rect x="-137" y="-10" width="131" height="20" rx="3" fill="url(#steel)"/>
+  <path d="M-110 -6H-17M-130 4H-16" stroke="#417a7e" stroke-width=".6"/>
+  <path d="M-13 -11H-2Q5 -10 11 -4V4Q5 10 -2 11H-13Z" fill="url(#steel)"/>
+  <path d="M-18 -10V10M-21 -10V10M-8 -11V11M-5 -11V11"/>
+  <path d="M5 -6 21 -6 27 -4 32 0 26 6 5 6Q-2 0 5 -6Z" fill="#c1dcda"/>
+  <path d="M25 0 40 -5 52 -5Q55 -2 49 -2L35 1 29 4Z" fill="#bcd8d7"/>
+  <path d="M25 0 40 6 51 8Q55 11 49 11L36 10 23 5Z" fill="#99c4c4"/>
+  <circle cx="7" cy="0" r="3" fill="#f1fafa"/><circle cx="24" cy="0" r="3.6" fill="#e7f6f4"/><path d="M14 -2H18M14 1.5H18M5 2 9 -2M22 2 26 -2"/>
+ </g>
+</defs>
+<rect width="360" height="178" fill="#e4f3f1"/><rect width="360" height="178" fill="url(#grid)"/>
+<g stroke="#288782" stroke-width=".85"><circle cx="180" cy="89" r="75" opacity=".47"/><circle cx="180" cy="89" r="65" stroke-dasharray="2 5" opacity=".55"/><path d="M180 8V29M180 149V170M99 89H119M241 89H261M180 83V95M174 89H186"/></g>
+<path d="M45 45V28H62M298 28H315V45M45 133V150H62M298 150H315V133" stroke="#568e8d" stroke-width="1.4"/>
+<use href="#jaw" transform="translate(108 113) rotate(-35) scale(1.05)"/>
+<use href="#jaw" transform="translate(254 104) rotate(218) scale(.93)"/>
+<g stroke="#007974"><path d="M145 77Q177 43 216 74" stroke-width="1.45" stroke-dasharray="3 4"/><circle cx="214" cy="74" r="8.6" stroke-dasharray="3 2"/><circle cx="214" cy="74" r="2.4" fill="#1c7b78"/></g>
+<g stroke="#c36637" stroke-width="1.45" transform="translate(153 83)"><circle r="16" fill="#ffe7ce" fill-opacity=".48"/><circle r="4.1" fill="#c36637" stroke="#fff"/><path d="M-22 0H-11M11 0H22M0 -22V-11M0 11V22"/></g>
+</svg>

@@ -1,0 +1,109 @@
+[
+  {
+    "year": 2027,
+    "online": 2026,
+    "venue": "Robotics and Autonomous Systems",
+    "volume": "209",
+    "pages": "105875",
+    "title": "Constrained kinematic calibration enabling closed-form inverse kinematics for single-port surgical robots",
+    "authors": "Bainan Liu, Weirong Wang, Dongsheng Li, Bo Pan, Yue Ai, Wenpeng Gao, Yili Fu",
+    "doi": "10.1016/j.robot.2026.105875",
+    "keywords": "手术机器人 单孔手术机器人 运动学标定 逆运动学 闭式解 RAS",
+    "key": "Liu2027Constrained"
+  },
+  {
+    "year": 2026,
+    "venue": "IEEE Robotics and Automation Letters",
+    "volume": "11",
+    "number": "12",
+    "pages": "14508–14515",
+    "title": "Phase-Aware Adaptive Endoscopic Field-of-View Control for Robot-Assisted Laparoscopic Surgery",
+    "authors": "Weirong Wang, Xueqing Wang, Guojun Niu, Gonghui Li, Yili Fu, Bo Pan",
+    "doi": "10.1109/LRA.2026.3747598",
+    "keywords": "腹腔镜 手术机器人 手术阶段感知 内窥镜自主视野控制 内镜 术野控制 RA-L RAL FoV",
+    "key": "Wang2026PhaseAware"
+  },
+  {
+    "year": 2026,
+    "conference": true,
+    "venue": "Medical Image Computing and Computer Assisted Intervention (MICCAI)",
+    "pages": "315–325",
+    "title": "Occlusion-Aware Disparity Estimation via Depth Prior Embedded Cost Volume for Stereo Endoscopic Images",
+    "authors": "Ziteng Liu, Dongdong He, Chenghong Zhang, Weirong Wang, Wenpeng Gao, Yili Fu",
+    "doi": "10.1007/978-3-032-38233-7_30",
+    "open": "https://papers.miccai.org/miccai-2026/0721-Paper4567.html",
+    "keywords": "立体内窥镜 双目内窥镜 视差估计 深度先验 遮挡 立体匹配",
+    "key": "Liu2026OcclusionAware"
+  },
+  {
+    "year": 2024,
+    "venue": "Pattern Recognition",
+    "volume": "156",
+    "pages": "110776",
+    "title": "LightCM-PNet: A lightweight pyramid network for real-time prostate segmentation in transrectal ultrasound",
+    "authors": "Weirong Wang, Bo Pan, Yue Ai, Gonghui Li, Yili Fu, Yanjie Liu",
+    "doi": "10.1016/j.patcog.2024.110776",
+    "keywords": "医学影像分割 前列腺分割 实时分割 经直肠超声 TRUS PR",
+    "key": "Wang2024LightCMPNet"
+  },
+  {
+    "year": 2024,
+    "venue": "Computers in Biology and Medicine",
+    "volume": "170",
+    "pages": "107999",
+    "title": "ParaCM-PNet: A CNN-tokenized MLP combined parallel dual pyramid network for prostate and prostate cancer segmentation in MRI",
+    "authors": "Weirong Wang, Bo Pan, Yue Ai, Gonghui Li, Yili Fu, Yanjie Liu",
+    "doi": "10.1016/j.compbiomed.2024.107999",
+    "keywords": "医学影像分割 前列腺癌分割 前列腺分割 磁共振 CBM",
+    "key": "Wang2024ParaCMPNet"
+  },
+  {
+    "year": 2023,
+    "venue": "Robotics and Autonomous Systems",
+    "volume": "166",
+    "pages": "104465",
+    "title": "Ultrasound-guide prostate biopsy robot and calibration based on dynamic kinematic error model with POE formula",
+    "authors": "Weirong Wang, Bo Pan, Yue Ai, Yili Fu, Gonghui Li, Yanjie Liu",
+    "doi": "10.1016/j.robot.2023.104465",
+    "keywords": "前列腺穿刺机器人 超声引导 活检 运动学标定 动态误差 RAS",
+    "key": "Wang2023Ultrasoundguide"
+  },
+  {
+    "year": 2021,
+    "venue": "The International Journal of Medical Robotics and Computer Assisted Surgery",
+    "volume": "17",
+    "number": "4",
+    "pages": "e2266",
+    "title": "Development of a transperineal prostate biopsy robot guided by MRI-TRUS image",
+    "authors": "Weirong Wang, Bo Pan, Yili Fu, Yanjie Liu",
+    "doi": "10.1002/rcs.2266",
+    "keywords": "前列腺穿刺机器人 经会阴 活检 磁共振 超声引导 IJMRCAS",
+    "key": "Wang2021Development"
+  },
+  {
+    "year": 2021,
+    "venue": "The International Journal of Medical Robotics and Computer Assisted Surgery",
+    "volume": "17",
+    "number": "1",
+    "pages": "e2190",
+    "title": "Magnetic resonance imaging and transrectal ultrasound prostate image segmentation based on improved level set for robotic prostate biopsy navigation",
+    "authors": "Weirong Wang, Bo Pan, Jiawen Yan, Yili Fu, Yanjie Liu",
+    "doi": "10.1002/rcs.2190",
+    "keywords": "医学影像分割 前列腺分割 穿刺机器人 活检 导航 水平集 磁共振 超声 IJMRCAS",
+    "key": "Wang2021Magnetic"
+  },
+  {
+    "year": 2018,
+    "conference": true,
+    "venue": "IEEE International Conference on Mechatronics and Automation (ICMA)",
+    "pages": "1117–1122",
+    "title": "For Prostate MRI Segmentation: A Prior-shape-based Level Set Model Combined with Gradient and Regional Information",
+    "authors": "Bo Pan, Weirong Wang, Jiawen Yan, Yili Fu",
+    "award": true,
+    "doi": "10.1109/ICMA.2018.8484342",
+    "keywords": "医学影像分割 前列腺分割 水平集 磁共振 形状先验 最佳会议论文奖",
+    "key": "Pan2018For",
+    "url": "https://ieeexplore.ieee.org/document/8484342",
+    "honor": "icma2018"
+  }
+]

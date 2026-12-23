@@ -1,0 +1,52 @@
+{
+  "intro": {
+    "en": "I set research priorities and technical direction, coordinate software engineers, AI researchers and clinical collaborators, and review project deliverables. I also work with surgeons to evaluate prototypes and refine the software.",
+    "zh": "我负责制定技术路线、安排项目优先级，协调算法、软件与医学团队的分工并组织交付评审。原型完成后，我邀请医生试用，带领团队根据反馈改进算法和交互设计。"
+  },
+  "items": [
+    {
+      "icon": "layers",
+      "title": {
+        "en": "3D surgical planning",
+        "zh": "术前规划与三维重建"
+      },
+      "description": {
+        "en": "For partial nephrectomy, we combine CT segmentation with manual contour refinement. Surgeons can rotate the 3D model and measure the distance between a tumor and nearby vessels.",
+        "zh": "以肾部分切除术为例，将增强 CT 自动分割与人工轮廓修正结合，重建肾脏、肿瘤和血管。医生可旋转模型，查看肿瘤与邻近血管的位置关系并进行三维测量。"
+      }
+    },
+    {
+      "icon": "scope",
+      "title": {
+        "en": "Intraoperative assistance",
+        "zh": "术中感知与语音交互"
+      },
+      "description": {
+        "en": "We combine instrument detection with surgical phase recognition in laparoscopic video. Voice commands let surgeons capture an image or change views without using a mouse or keyboard.",
+        "zh": "从腹腔镜视频中识别手术阶段，检测画面中的器械。医生可以通过语音指令截图或切换页面，无需手动操作鼠标和键盘。"
+      }
+    },
+    {
+      "icon": "video",
+      "title": {
+        "en": "Surgical video review",
+        "zh": "术后视频复盘"
+      },
+      "description": {
+        "en": "We link events in a review report to the corresponding video segments. Surgeons can jump to a moment of interest, check its duration and review the surrounding footage.",
+        "zh": "将报告中的关键事件与视频时间轴关联。医生可从报告跳到对应片段，核对事件时长，回看前后操作。"
+      }
+    },
+    {
+      "icon": "needle",
+      "title": {
+        "en": "Learning to suture",
+        "zh": "机器人自主缝合研究"
+      },
+      "description": {
+        "en": "We study how a robot can learn needle handling and tissue puncture from demonstrations. Bench experiments examine how instrument motion follows visual cues during each step.",
+        "zh": "结合内窥镜画面与器械运动，让机器人从示教中学习持针、进针等动作，并在台架上评估动作执行情况。"
+      }
+    }
+  ]
+}

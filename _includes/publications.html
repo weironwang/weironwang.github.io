@@ -1,0 +1,39 @@
+{% assign papers = site.data.papers %}
+{% assign conferences = 0 %}
+{% assign first_authors = 0 %}
+{% assign year_list = "" %}
+{% for paper in papers %}
+  {% if paper.conference %}{% assign conferences = conferences | plus: 1 %}{% endif %}
+  {% assign lead = paper.authors | split: ", " | first | strip %}
+  {% if lead == "Weirong Wang" %}{% assign first_authors = first_authors | plus: 1 %}{% endif %}
+  {% assign published = paper.online | default: paper.year %}
+  {% assign year_list = year_list | append: published | append: "," %}
+{% endfor %}
+{% assign years = year_list | split: "," | uniq | sort | reverse %}
+ <div id="publications">
+  <div class="heading pubhead"><h1><span class="en">Publications</span><span class="zh">学术论文</span></h1>
+   <button class="download script" id="export"><svg><use href="#down"/></svg><span class="en">Export BibTeX</span><span class="zh">导出 BibTeX</span></button>
+  </div>
+  <div class="tools script">
+   <div class="filters" role="group" aria-label="Filter / 筛选">
+    <button data-kind="all" aria-pressed="true"><span class="en">All</span><span class="zh">全部</span> <span class="count">{{ papers.size }}</span></button>
+    <button data-kind="journal" aria-pressed="false"><span class="en">Journals</span><span class="zh">期刊</span> <span class="count">{{ papers.size | minus: conferences }}</span></button>
+    <button data-kind="conference" aria-pressed="false"><span class="en">Conferences</span><span class="zh">会议</span> <span class="count">{{ conferences }}</span></button>
+    <button data-kind="first" aria-pressed="false"><span class="en">First author</span><span class="zh">第一作者</span> <span class="count">{{ first_authors }}</span></button>
+   </div>
+   <label class="search"><svg><use href="#glass"/></svg><input id="find" type="search" aria-label="Search publications / 搜索论文" placeholder="Search papers, authors…"></label>
+  </div>
+  <p id="empty" hidden><span class="en">No papers match your search.</span><span class="zh">没有符合条件的论文。</span> <button id="reset"><span class="en">Reset filters</span><span class="zh">清除筛选</span></button></p>
+  <div class="book">
+   {% for year in years %}
+    {% unless year == blank %}
+    <section class="year"><h2>{{ year | escape }}</h2><div>
+     {% for paper in papers %}
+       {% assign published = paper.online | default: paper.year | append: "" %}
+       {% if published == year %}{% include paper.html %}{% endif %}
+     {% endfor %}
+    </div></section>
+    {% endunless %}
+   {% endfor %}
+  </div>
+ </div>

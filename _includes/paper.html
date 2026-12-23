@@ -1,0 +1,43 @@
+{% assign doi_url = "https://doi.org/" | append: paper.doi %}
+{% assign article_url = paper.url | default: doi_url %}
+{% assign lead = paper.authors | split: ", " | first | strip %}
+{% assign names = paper.authors | escape | replace: "Weirong Wang", "<strong>Weirong Wang</strong>" %}
+{% assign cite_key = paper.key %}
+{% unless cite_key %}
+  {% assign surname = lead | split: " " | last %}
+  {% assign suffix = paper.title | split: " " | first | remove: "-" | remove: ":" %}
+  {% assign cite_key = surname | append: paper.year | append: suffix %}
+{% endunless %}
+{% if paper.conference %}
+  {% assign category = "conference" %}
+  {% assign bib_type = "inproceedings" %}
+  {% assign venue_field = "booktitle" %}
+{% else %}
+  {% assign category = "journal" %}
+  {% assign bib_type = "article" %}
+  {% assign venue_field = "journal" %}
+{% endif %}
+<article class="paper" data-type="{{ category }}" data-keywords="{{ paper.keywords | escape }}" data-first="{% if lead == 'Weirong Wang' %}1{% else %}0{% endif %}">
+<h3 lang="en"><a href="{{ article_url | escape }}" target="_blank" rel="noopener">{{ paper.title | escape }}</a></h3>
+<p class="authors" lang="en">{{ names }}</p>
+<p class="venue">{{ paper.venue | escape }} · {{ paper.year }}{% if paper.volume %}, {{ paper.volume | escape }}{% endif %}{% if paper.number %}({{ paper.number | escape }}){% endif %}{% if paper.pages %}, {{ paper.pages | escape }}{% endif %}{% if paper.online %} · <span class="en">Online {{ paper.online }}</span><span class="zh">{{ paper.online }} 年在线发表</span>{% endif %}</p>
+<div class="links">
+ <a href="{{ doi_url | escape }}" target="_blank" rel="noopener">DOI <svg class="out" aria-hidden="true"><use href="#out"/></svg></a>
+ {% if paper.open %}
+ <a href="{{ paper.open | escape }}" target="_blank" rel="noopener"><span class="en">Open access</span><span class="zh">公开全文</span><svg class="out" aria-hidden="true"><use href="#out"/></svg></a>
+ {% endif %}
+ <details><summary>BibTeX</summary>
+ <div class="citation"><pre><code>@{{ bib_type }}&#123;{{ cite_key | escape }},
+  title = &#123;&#123;{{ paper.title | escape }}&#125;&#125;,
+  author = &#123;{{ paper.authors | replace: ", ", " and " | escape }}&#125;,
+  {{ venue_field }} = &#123;{{ paper.venue | escape }}&#125;,
+  year = &#123;{{ paper.year }}&#125;,{% if paper.volume %}
+  volume = &#123;{{ paper.volume | escape }}&#125;,{% endif %}{% if paper.number %}
+  number = &#123;{{ paper.number | escape }}&#125;,{% endif %}{% if paper.pages %}
+  pages = &#123;{{ paper.pages | replace: "–", "--" | escape }}&#125;,{% endif %}
+  doi = &#123;{{ paper.doi | escape }}&#125;
+&#125;</code></pre><button class="copy script"><svg aria-hidden="true"><use href="#copy"/></svg><span class="en">Copy</span><span class="zh">复制</span></button></div>
+ </details>
+ {% if paper.award %}<span class="award"><span class="en">Best Conference Paper Award</span><span class="zh">最佳会议论文奖</span></span>{% endif %}
+</div>
+</article>
