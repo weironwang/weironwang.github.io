@@ -626,11 +626,11 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
   <section class="service section">
    <h2><span class="en">Honors &amp; service</span><span class="zh">荣誉与学术服务</span></h2>
    <div class="achievement"><time>2026</time><div>
-    <a href="https://miccai.org/2026/09/07/miccai-quarterly-fall-september-2026/" target="_blank" rel="noopener"><span class="en">MICCAI Outstanding Reviewer Award</span><span class="zh">MICCAI 杰出审稿人奖</span><svg class="out"><use href="#out"/></svg></a>
+    <a href="https://miccai.org/conference-awards/miccai-outstanding-reviewer-award/" target="_blank" rel="noopener"><span class="en">MICCAI Outstanding Reviewer Award</span><span class="zh">MICCAI 杰出审稿人奖</span><svg class="out"><use href="#out"/></svg></a>
     <p class="en">One of ten reviewers recognized by MICCAI in 2026.</p><p class="zh">2026 年全球 10 位获奖审稿人之一。</p>
    </div></div>
    <div class="achievement"><time>2018</time><div>
-    <a href="https://doi.org/10.1109/ICMA.2018.8484350" target="_blank" rel="noopener"><span class="en">IEEE ICMA Best Conference Paper Award</span><span class="zh">IEEE ICMA 最佳会议论文奖</span><svg class="out"><use href="#out"/></svg></a>
+    <strong><span class="en">IEEE ICMA Best Conference Paper Award</span><span class="zh">IEEE ICMA 最佳会议论文奖</span></strong>
     <p class="en">My advisor, Prof. Bo Pan, was first author and I was second author on our paper on prostate MRI segmentation.</p><p class="zh">前列腺 MRI 分割研究，导师潘博教授为第一作者，本人为第二作者。</p>
    </div></div>
    <div class="achievement"><b><span class="en">Reviewer</span><span class="zh">期刊审稿</span></b><div><p>Artificial Intelligence in Medicine, Computers in Biology and Medicine, Engineering Applications of Artificial Intelligence, Pattern Recognition.</p></div></div>
@@ -784,10 +784,10 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 </div></section>
 <section class="year"><h2>2018</h2><div>
 <article class="paper" data-type="conference" data-keywords="医学影像分割 前列腺分割 水平集 磁共振 形状先验 最佳会议论文奖" data-first="0">
-<h3 lang="en"><a href="https://doi.org/10.1109/ICMA.2018.8484350" target="_blank" rel="noopener">For Prostate MRI Segmentation: A Prior-shape-based Level Set Model Combined with Gradient and Regional Information</a></h3>
+<h3 lang="en">For Prostate MRI Segmentation: A Prior-shape-based Level Set Model Combined with Gradient and Regional Information</h3>
 <p class="authors" lang="en">Bo Pan, <strong>Weirong Wang</strong>, Jiawen Yan, Yili Fu</p>
 <p class="venue">IEEE International Conference on Mechatronics and Automation (ICMA) · 2018, 1117–1122</p>
-<div class="links"><a href="https://doi.org/10.1109/ICMA.2018.8484350" target="_blank" rel="noopener">DOI <svg class="out" aria-hidden="true"><use href="#out"/></svg></a><details><summary>BibTeX</summary>
+<div class="links"><details><summary>BibTeX</summary>
 <div class="citation"><pre><code>@inproceedings{Pan2018For,
   title = {{For Prostate MRI Segmentation: A Prior-shape-based Level Set Model Combined with Gradient and Regional Information}},
   author = {Bo Pan and Weirong Wang and Jiawen Yan and Yili Fu},
@@ -854,7 +854,7 @@ function selectPapers() {
   filters.forEach(b => b.setAttribute('aria-pressed',String(b.dataset.kind===kind)));
   papers.forEach(p => {
     const group = kind==='all'||(kind==='first'?p.dataset.first==='1':p.dataset.type===kind);
-    const title = [p.querySelector('h3').textContent,p.querySelector('.authors').textContent,p.querySelector('.venue').textContent,p.querySelector('h3 a').href,p.dataset.keywords,'王炜荣'].join(' ').toLowerCase();
+    const title = [p.querySelector('h3').textContent,p.querySelector('.authors').textContent,p.querySelector('.venue').textContent,p.querySelector('h3 a')?.href ?? '',p.dataset.keywords,'王炜荣'].join(' ').toLowerCase();
     p.hidden = !group || !terms.every(q=>title.includes(q));
   });
   $$('.year').forEach(y=>y.hidden=!y.querySelector('.paper:not([hidden])'));
