@@ -8,6 +8,7 @@
     "title": "Constrained kinematic calibration enabling closed-form inverse kinematics for single-port surgical robots",
     "authors": "Bainan Liu, Weirong Wang, Dongsheng Li, Bo Pan, Yue Ai, Wenpeng Gao, Yili Fu",
     "doi": "10.1016/j.robot.2026.105875",
+    "url": "https://www.researchgate.net/publication/418842183_Constrained_kinematic_calibration_enabling_closed-form_inverse_kinematics_for_single-port_surgical_robots",
     "keywords": "手术机器人 单孔手术机器人 运动学标定 逆运动学 闭式解 RAS",
     "key": "Liu2027Constrained"
   },
@@ -43,6 +44,7 @@
     "title": "LightCM-PNet: A lightweight pyramid network for real-time prostate segmentation in transrectal ultrasound",
     "authors": "Weirong Wang, Bo Pan, Yue Ai, Gonghui Li, Yili Fu, Yanjie Liu",
     "doi": "10.1016/j.patcog.2024.110776",
+    "url": "https://www.researchgate.net/publication/382256873_LightCM-PNet_A_lightweight_pyramid_network_for_real-time_prostate_segmentation_in_transrectal_ultrasound",
     "keywords": "医学影像分割 前列腺分割 实时分割 经直肠超声 TRUS PR",
     "key": "Wang2024LightCMPNet"
   },
@@ -54,6 +56,7 @@
     "title": "ParaCM-PNet: A CNN-tokenized MLP combined parallel dual pyramid network for prostate and prostate cancer segmentation in MRI",
     "authors": "Weirong Wang, Bo Pan, Yue Ai, Gonghui Li, Yili Fu, Yanjie Liu",
     "doi": "10.1016/j.compbiomed.2024.107999",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38244470/",
     "keywords": "医学影像分割 前列腺癌分割 前列腺分割 磁共振 CBM",
     "key": "Wang2024ParaCMPNet"
   },
@@ -65,6 +68,7 @@
     "title": "Ultrasound-guide prostate biopsy robot and calibration based on dynamic kinematic error model with POE formula",
     "authors": "Weirong Wang, Bo Pan, Yue Ai, Yili Fu, Gonghui Li, Yanjie Liu",
     "doi": "10.1016/j.robot.2023.104465",
+    "url": "https://www.researchgate.net/publication/370942459_Ultrasound-guide_prostate_biopsy_robot_and_calibration_based_on_dynamic_kinematic_error_model_with_POE_formula",
     "keywords": "前列腺穿刺机器人 超声引导 活检 运动学标定 动态误差 RAS",
     "key": "Wang2023Ultrasoundguide"
   },
@@ -77,6 +81,7 @@
     "title": "Development of a transperineal prostate biopsy robot guided by MRI-TRUS image",
     "authors": "Weirong Wang, Bo Pan, Yili Fu, Yanjie Liu",
     "doi": "10.1002/rcs.2266",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33887097/",
     "keywords": "前列腺穿刺机器人 经会阴 活检 磁共振 超声引导 IJMRCAS",
     "key": "Wang2021Development"
   },
@@ -89,6 +94,7 @@
     "title": "Magnetic resonance imaging and transrectal ultrasound prostate image segmentation based on improved level set for robotic prostate biopsy navigation",
     "authors": "Weirong Wang, Bo Pan, Jiawen Yan, Yili Fu, Yanjie Liu",
     "doi": "10.1002/rcs.2190",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33125811/",
     "keywords": "医学影像分割 前列腺分割 穿刺机器人 活检 导航 水平集 磁共振 超声 IJMRCAS",
     "key": "Wang2021Magnetic"
   },

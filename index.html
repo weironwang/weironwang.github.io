@@ -7,7 +7,7 @@ layout: none
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Weirong Wang · 王炜荣 | Surgical Robotics &amp; Medical AI</title>
-<meta name="description" content="Weirong Wang, PhD. Research in surgical robotics, endoscopic camera control, medical image segmentation and image-guided interventions at HIAS, UCAS. 王炜荣，国科大杭州高等研究院博士后。">
+<meta name="description" content="Weirong Wang, PhD, is a postdoctoral researcher at HIAS, UCAS. His research focuses on autonomous endoscope control and surgical AI. 王炜荣，中国科学院大学杭州高等研究院博士后，研究方向为内窥镜自主跟随与智能外科。">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
@@ -50,11 +50,14 @@ layout: none
     <h1 id="name"><span class="en">Weirong Wang <small lang="zh-CN">王炜荣</small></span><span class="zh">王炜荣 <small lang="en">Weirong Wang</small></span></h1>
     <div class="field"><span class="en">Surgical Robotics &amp; Medical AI</span><span class="zh">手术机器人与医疗人工智能</span></div>
    </div>
+   {% assign hias_profile = "https://admission.ucas.edu.cn/info/ZhaoshengDanweiDetail/9adf9e50-424b-44c8-b2dc-900ef9344373/8021622027" %}
    <div class="bio">
-    <div class="en"><p>I'm a postdoctoral researcher at the <a href="https://hias.ucas.ac.cn/" target="_blank" rel="noopener">Hangzhou Institute for Advanced Study</a>, University of Chinese Academy of Sciences. I also lead advanced research part-time at <a href="https://www.weisebot.com/" target="_blank" rel="noopener">WEISEBOT</a>.</p>
-    <p>I study how surgical robots can use images to guide motion. My work ranges from deciding which instrument an endoscope should follow to guiding a biopsy needle toward a target identified on MRI.</p></div>
-    <div class="zh"><p>我是<a href="https://hias.ucas.ac.cn/" target="_blank" rel="noopener">中国科学院大学杭州高等研究院</a>博士后，合作导师为顾建军院士，兼任<a href="https://www.weisebot.com/" target="_blank" rel="noopener">唯精医疗</a>前瞻技术研究院负责人。博士毕业于哈尔滨工业大学机械工程专业。</p>
-    <p>我研究手术机器人如何根据图像调整动作。多把器械同时出现在画面里，内窥镜应该跟随哪一把？医生在磁共振图像上选定靶点后，机器人如何在超声引导下准确进针？</p></div>
+    <div class="en"><p>I'm a postdoctoral researcher at the <a href="{{ hias_profile | escape }}" title="Institute profile on the UCAS admissions website" target="_blank" rel="noopener">Hangzhou Institute for Advanced Study</a>, University of Chinese Academy of Sciences. I also lead advanced research part-time at <a href="https://www.weisebot.com/" target="_blank" rel="noopener">WEISEBOT</a>.</p>
+    <p>My research focuses on autonomous endoscope control and surgical AI. I use surgical phase recognition and instrument tracking to keep key maneuvers in view. I also work on intraoperative assistance, surgical video review and autonomous robotic suturing.</p>
+    <p>For my PhD in mechanical engineering at Harbin Institute of Technology, I developed a prostate biopsy robot guided by MRI and transrectal ultrasound.</p></div>
+    <div class="zh"><p>我是<a href="{{ hias_profile | escape }}" title="国科大招生信息网 · 杭高院介绍" target="_blank" rel="noopener">中国科学院大学杭州高等研究院</a>博士后，合作导师为顾建军院士，兼任<a href="https://www.weisebot.com/" target="_blank" rel="noopener">唯精医疗</a>前瞻技术研究院负责人。</p>
+    <p>我目前主要研究内窥镜自主跟随与智能外科。我将手术阶段识别与器械跟踪相结合，引导镜头跟随关键操作。在智能外科方面，我关注术中辅助、术后视频复盘和机器人自主缝合。</p>
+    <p>在哈尔滨工业大学攻读机械工程博士学位期间，我研制了磁共振与经直肠超声联合引导的前列腺穿刺机器人。</p></div>
     <div class="contact">
      <a href="mailto:weiron.wang@outlook.com"><svg aria-hidden="true"><use href="#mail"/></svg>weiron.wang@outlook.com</a>
      <a href="https://orcid.org/0000-0001-7677-5150" target="_blank" rel="noopener">ORCID<svg class="out"><use href="#out"/></svg></a>
@@ -78,7 +81,9 @@ layout: none
       <span class="loupe" aria-hidden="true"><svg><use href="#expand"/></svg></span>
       <span class="sr"><span class="en">View illustration</span><span class="zh">查看研究示意</span></span>
      </button>
-     <h3><a href="https://doi.org/10.1109/LRA.2026.3747598" target="_blank" rel="noopener"><span class="en">Endoscopic view control</span><span class="zh">内窥镜自主视野控制</span><svg class="out"><use href="#out"/></svg></a></h3>
+     {% assign featured = site.data.papers | where: "key", "Wang2026PhaseAware" | first %}
+     {% assign featured_doi = "https://doi.org/" | append: featured.doi %}
+     <h3><a href="{{ featured.url | default: featured_doi | escape }}" target="_blank" rel="noopener"><span class="en">Endoscopic view control</span><span class="zh">内窥镜自主视野控制</span><svg class="out"><use href="#out"/></svg></a></h3>
      <p class="en">We use the current phase of surgery to decide which instruments to follow and where to center the endoscopic view.</p>
      <p class="zh">根据手术阶段动态调整不同器械的权重，结合器械位置估计术野中心，引导镜头跟随关键操作。</p>
      <small>IEEE RA-L <b>·</b> 2026</small>
@@ -90,7 +95,9 @@ layout: none
       <span class="loupe" aria-hidden="true"><svg><use href="#expand"/></svg></span>
       <span class="sr"><span class="en">View illustration</span><span class="zh">查看研究示意</span></span>
      </button>
-     <h3><a href="https://doi.org/10.1016/j.patcog.2024.110776" target="_blank" rel="noopener"><span class="en">Ultrasound segmentation</span><span class="zh">超声图像分割</span><svg class="out"><use href="#out"/></svg></a></h3>
+     {% assign featured = site.data.papers | where: "key", "Wang2024LightCMPNet" | first %}
+     {% assign featured_doi = "https://doi.org/" | append: featured.doi %}
+     <h3><a href="{{ featured.url | default: featured_doi | escape }}" target="_blank" rel="noopener"><span class="en">Ultrasound segmentation</span><span class="zh">超声图像分割</span><svg class="out"><use href="#out"/></svg></a></h3>
      <p class="en">LightCM-PNet combines local detail with wider image context to trace the prostate boundary in real time on ultrasound.</p>
      <p class="zh">设计轻量级网络 LightCM-PNet，结合局部细节与全局信息，在超声图像中实时勾画前列腺边界。</p>
      <small>Pattern Recognition <b>·</b> 2024</small>
@@ -102,7 +109,9 @@ layout: none
       <span class="loupe" aria-hidden="true"><svg><use href="#expand"/></svg></span>
       <span class="sr"><span class="en">View illustration</span><span class="zh">查看研究示意</span></span>
      </button>
-     <h3><a href="https://doi.org/10.1016/j.robot.2023.104465" target="_blank" rel="noopener"><span class="en">Image-guided biopsy</span><span class="zh">影像引导穿刺机器人</span><svg class="out"><use href="#out"/></svg></a></h3>
+     {% assign featured = site.data.papers | where: "key", "Wang2023Ultrasoundguide" | first %}
+     {% assign featured_doi = "https://doi.org/" | append: featured.doi %}
+     <h3><a href="{{ featured.url | default: featured_doi | escape }}" target="_blank" rel="noopener"><span class="en">Image-guided biopsy</span><span class="zh">影像引导穿刺机器人</span><svg class="out"><use href="#out"/></svg></a></h3>
      <p class="en">We built an ultrasound-guided biopsy robot and modeled how its positioning error changes as the arm moves.</p>
      <p class="zh">研制超声引导的前列腺穿刺机器人，建立动态运动学误差模型，补偿机械臂在不同姿态下的定位偏差。</p>
      <small>Robotics and Autonomous Systems <b>·</b> 2023</small>

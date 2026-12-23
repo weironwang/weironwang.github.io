@@ -18,13 +18,13 @@ Personal website for research in surgical robotics and medical AI.
 
 ### 更新论文
 
-在 `_data/papers.json` 中复制一条相近的记录，替换各字段。只填 DOI 编号即可自动生成 DOI 链接。可选字段 `url` 用于题名指向出版方的文章页面，`open` 用于开放全文链接。
+在 `_data/papers.json` 中复制一条相近的记录，替换各字段。只填 DOI 编号即可自动生成 DOI 链接。可选字段 `url` 用于指定题名的目标页面，例如出版方、PubMed 或 ResearchGate 的对应论文记录。没有 `url` 时题名默认链接到 DOI。更换论文时请同步更新或移除旧的 `url` 和开放全文链接 `open`。
 
 - 作者按署名顺序填写，用英文逗号加空格分隔。第一作者为 Weirong Wang 时自动计入第一作者筛选。
 - 年份 `year` 为正式卷期的年份。提前在线发表可填 `online`，列表按首次发表年份倒序排列，同一年按 JSON 中的顺序展示。
 - 会议论文将 `conference` 设为 `true`。用 `keywords` 补充中文检索词和缩写。建议为每篇论文指定唯一的 `key` 作为 BibTeX 引用键。
 - `award` 控制最佳会议论文奖标识。ICMA 2018 条目的 `honor` 值为 `icma2018`，荣誉栏与题名共享该记录的 `url`。
-- 首页精选研究单独编排。仅新增普通论文时无需修改首页模板。
+- 首页代表研究按 `key` 读取论文链接，示意图弹窗与论文标题使用同一入口。请保持已有 `key` 唯一且稳定。新增普通论文时无需修改首页模板。
 
 ### 更新项目
 
