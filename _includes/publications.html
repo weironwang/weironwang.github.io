@@ -1,9 +1,14 @@
 {% assign papers = site.data.papers %}
 {% assign conferences = 0 %}
+{% assign preprints = 0 %}
 {% assign first_authors = 0 %}
 {% assign year_list = "" %}
 {% for paper in papers %}
-  {% if paper.conference %}{% assign conferences = conferences | plus: 1 %}{% endif %}
+  {% if paper.arxiv %}
+    {% assign preprints = preprints | plus: 1 %}
+  {% elsif paper.conference %}
+    {% assign conferences = conferences | plus: 1 %}
+  {% endif %}
   {% assign lead = paper.authors | split: ", " | first | strip %}
   {% if lead == "Weirong Wang" %}{% assign first_authors = first_authors | plus: 1 %}{% endif %}
   {% assign published = paper.online | default: paper.year %}
@@ -17,8 +22,11 @@
   <div class="tools script">
    <div class="filters" role="group" aria-label="Filter / 筛选">
     <button data-kind="all" aria-pressed="true"><span class="en">All</span><span class="zh">全部</span> <span class="count">{{ papers.size }}</span></button>
-    <button data-kind="journal" aria-pressed="false"><span class="en">Journals</span><span class="zh">期刊</span> <span class="count">{{ papers.size | minus: conferences }}</span></button>
+    <button data-kind="journal" aria-pressed="false"><span class="en">Journals</span><span class="zh">期刊</span> <span class="count">{{ papers.size | minus: conferences | minus: preprints }}</span></button>
     <button data-kind="conference" aria-pressed="false"><span class="en">Conferences</span><span class="zh">会议</span> <span class="count">{{ conferences }}</span></button>
+    {% if preprints > 0 %}
+    <button data-kind="preprint" aria-pressed="false"><span class="en">Preprints</span><span class="zh">预印本</span> <span class="count">{{ preprints }}</span></button>
+    {% endif %}
     <button data-kind="first" aria-pressed="false"><span class="en">First author</span><span class="zh">第一作者</span> <span class="count">{{ first_authors }}</span></button>
    </div>
    <label class="search"><svg><use href="#glass"/></svg><input id="find" type="search" aria-label="Search publications / 搜索论文" placeholder="Search papers, authors…"></label>

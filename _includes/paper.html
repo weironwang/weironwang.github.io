@@ -8,7 +8,11 @@
   {% assign suffix = paper.title | split: " " | first | remove: "-" | remove: ":" %}
   {% assign cite_key = surname | append: paper.year | append: suffix %}
 {% endunless %}
-{% if paper.conference %}
+{% if paper.arxiv %}
+  {% assign category = "preprint" %}
+  {% assign bib_type = "misc" %}
+  {% assign article_url = "https://arxiv.org/abs/" | append: paper.arxiv %}
+{% elsif paper.conference %}
   {% assign category = "conference" %}
   {% assign bib_type = "inproceedings" %}
   {% assign venue_field = "booktitle" %}
@@ -20,17 +24,27 @@
 <article class="paper" data-type="{{ category }}" data-keywords="{{ paper.keywords | escape }}" data-first="{% if lead == 'Weirong Wang' %}1{% else %}0{% endif %}">
 <h3 lang="en"><a href="{{ article_url | escape }}" target="_blank" rel="noopener">{{ paper.title | escape }}</a></h3>
 <p class="authors" lang="en">{{ names }}</p>
+{% if paper.arxiv %}
+<p class="venue"><strong><span class="en">Preprint</span><span class="zh">预印本</span></strong> · arXiv:{{ paper.arxiv | escape }} · {{ paper.year }}{% if paper.submitted_to %} · <span class="en">Submitted to </span><span class="zh">已投稿至 </span><i lang="en">{{ paper.submitted_to | escape }}</i>{% endif %}</p>
+{% else %}
 <p class="venue">{{ paper.venue | escape }} · {{ paper.year }}{% if paper.volume %}, {{ paper.volume | escape }}{% endif %}{% if paper.number %}({{ paper.number | escape }}){% endif %}{% if paper.pages %}, {{ paper.pages | escape }}{% endif %}{% if paper.online %} · <span class="en">Online {{ paper.online }}</span><span class="zh">{{ paper.online }} 年在线发表</span>{% endif %}</p>
+{% endif %}
 <div class="links">
  <a href="{{ doi_url | escape }}" target="_blank" rel="noopener">DOI <svg class="out" aria-hidden="true"><use href="#out"/></svg></a>
- {% if paper.open %}
+ {% if paper.arxiv %}
+ <a href="https://arxiv.org/pdf/{{ paper.arxiv | escape }}" target="_blank" rel="noopener">PDF <svg class="out" aria-hidden="true"><use href="#out"/></svg></a>
+ {% elsif paper.open %}
  <a href="{{ paper.open | escape }}" target="_blank" rel="noopener"><span class="en">Open access</span><span class="zh">公开全文</span><svg class="out" aria-hidden="true"><use href="#out"/></svg></a>
  {% endif %}
  <details><summary>BibTeX</summary>
  <div class="citation"><pre><code>@{{ bib_type }}&#123;{{ cite_key | escape }},
   title = &#123;&#123;{{ paper.title | escape }}&#125;&#125;,
-  author = &#123;{{ paper.authors | replace: ", ", " and " | escape }}&#125;,
-  {{ venue_field }} = &#123;{{ paper.venue | escape }}&#125;,
+  author = &#123;{{ paper.authors | replace: ", ", " and " | escape }}&#125;,{% if paper.arxiv %}
+  eprint = &#123;{{ paper.arxiv | escape }}&#125;,
+  archivePrefix = &#123;arXiv&#125;,{% if paper.primary_class %}
+  primaryClass = &#123;{{ paper.primary_class | escape }}&#125;,{% endif %}
+  url = &#123;{{ article_url | escape }}&#125;,{% else %}
+  {{ venue_field }} = &#123;{{ paper.venue | escape }}&#125;,{% endif %}
   year = &#123;{{ paper.year }}&#125;,{% if paper.volume %}
   volume = &#123;{{ paper.volume | escape }}&#125;,{% endif %}{% if paper.number %}
   number = &#123;{{ paper.number | escape }}&#125;,{% endif %}{% if paper.pages %}

@@ -23,6 +23,7 @@ Personal website for research in surgical robotics and medical AI.
 - 作者按署名顺序填写，用英文逗号加空格分隔。第一作者为 Weirong Wang 时自动计入第一作者筛选。
 - 年份 `year` 为正式卷期的年份。提前在线发表可填 `online`，列表按首次发表年份倒序排列，同一年按 JSON 中的顺序展示。
 - 会议论文将 `conference` 设为 `true`。用 `keywords` 补充中文检索词和缩写。建议为每篇论文指定唯一的 `key` 作为 BibTeX 引用键。
+- arXiv 预印本填写 `arxiv` 编号、预印本 DOI 和主学科 `primary_class`。可用 `submitted_to` 标明投稿期刊。预印本单独统计，BibTeX 引用公开版本。正式发表后请在原记录上移除这三个专用字段，更新期刊、年份、卷期、页码或文章号及 DOI，避免重复计数。
 - `award` 控制最佳会议论文奖标识。ICMA 2018 条目的 `honor` 值为 `icma2018`，荣誉栏与题名共享该记录的 `url`。
 - 首页代表研究按 `key` 读取论文链接，示意图弹窗与论文标题使用同一入口。请保持已有 `key` 唯一且稳定。新增普通论文时无需修改首页模板。
 
