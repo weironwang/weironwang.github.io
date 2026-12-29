@@ -21,7 +21,7 @@
   {% assign bib_type = "article" %}
   {% assign venue_field = "journal" %}
 {% endif %}
-<article class="paper" data-type="{{ category }}" data-keywords="{{ paper.keywords | escape }}" data-first="{% if lead == 'Weirong Wang' %}1{% else %}0{% endif %}">
+<article class="paper" data-type="{{ category }}" data-keywords="{{ paper.keywords | escape }}{% if paper.arxiv %} {{ doi_url | escape }}{% endif %}" data-first="{% if lead == 'Weirong Wang' %}1{% else %}0{% endif %}">
 <h3 lang="en"><a href="{{ article_url | escape }}" target="_blank" rel="noopener">{{ paper.title | escape }}</a></h3>
 <p class="authors" lang="en">{{ names }}</p>
 {% if paper.arxiv %}
@@ -30,11 +30,16 @@
 <p class="venue">{{ paper.venue | escape }} · {{ paper.year }}{% if paper.volume %}, {{ paper.volume | escape }}{% endif %}{% if paper.number %}({{ paper.number | escape }}){% endif %}{% if paper.pages %}, {{ paper.pages | escape }}{% endif %}{% if paper.online %} · <span class="en">Online {{ paper.online }}</span><span class="zh">{{ paper.online }} 年在线发表</span>{% endif %}</p>
 {% endif %}
 <div class="links">
- <a href="{{ doi_url | escape }}" target="_blank" rel="noopener">DOI <svg class="out" aria-hidden="true"><use href="#out"/></svg></a>
  {% if paper.arxiv %}
- <a href="https://arxiv.org/pdf/{{ paper.arxiv | escape }}" target="_blank" rel="noopener">PDF <svg class="out" aria-hidden="true"><use href="#out"/></svg></a>
- {% elsif paper.open %}
+ <a href="{{ article_url | escape }}" target="_blank" rel="noopener">arXiv</a>
+ <span aria-hidden="true">·</span>
+ <a href="https://arxiv.org/pdf/{{ paper.arxiv | escape }}" target="_blank" rel="noopener">PDF</a>
+ <span aria-hidden="true">·</span>
+ {% else %}
+ <a href="{{ doi_url | escape }}" target="_blank" rel="noopener">DOI <svg class="out" aria-hidden="true"><use href="#out"/></svg></a>
+ {% if paper.open %}
  <a href="{{ paper.open | escape }}" target="_blank" rel="noopener"><span class="en">Open access</span><span class="zh">公开全文</span><svg class="out" aria-hidden="true"><use href="#out"/></svg></a>
+ {% endif %}
  {% endif %}
  <details><summary>BibTeX</summary>
  <div class="citation"><pre><code>@{{ bib_type }}&#123;{{ cite_key | escape }},
