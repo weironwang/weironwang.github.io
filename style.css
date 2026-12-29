@@ -25,8 +25,8 @@ html{scroll-padding-top:79px}
 .topbar,.heading,footer .wrap,.tools{justify-content:space-between}
 .topbar{height:78px}
 .brand{gap:12px;color:var(--ink);font-size:18px;font-weight:700;letter-spacing:-.6px}
-.brand img{width:40px;height:auto}
-#theme:checked~.shell .brand img{filter:brightness(1.8)}
+.brand img{width:40px;height:auto;filter:brightness(0)}
+#theme:checked~.shell .brand img{filter:brightness(0) invert(1)}
 nav{height:100%;gap:30px;font-size:15px}
 nav i{height:18px;width:1px;background:var(--line)}
 nav a,nav label{height:100%;position:relative;color:var(--text);gap:7px}

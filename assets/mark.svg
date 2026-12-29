@@ -1,7 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 32">
-  <path fill="#087b76" fill-rule="evenodd" d="
-    M1 4H8L13 19.5 16.75 9.65
-    A4.6 4.6 0 1 1 23.25 9.65
-    L27 19.5 32 4H39L30 28H24.5L20 15.5 15.5 28H10Z
-    M17.6 6.4a2.4 2.4 0 1 0 4.8 0 2.4 2.4 0 1 0-4.8 0Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 32" fill="#101418">
+  <style>@media (prefers-color-scheme: dark) { path { fill: #fff } }</style>
+  <path fill-rule="evenodd" d="
+    M0 4H7.4L16.1 24.27 18.4 18.91 12 4H19.4L22.1 10.29 24.8 4H28
+    L23.7 14.02 28.1 24.27 36.8 4H40L29.7 28H22.3L20 22.64 17.7 28H10.3Z
+    M3.14 6.2h3l8.42 19.6h-3Z
+    M15.14 6.2h3l8.42 19.6h-3Z"/>
 </svg>
